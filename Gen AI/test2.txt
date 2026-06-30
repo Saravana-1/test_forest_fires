@@ -1,0 +1,2 @@
+This is very crucial operation 
+This is a  test for write and read a file 
